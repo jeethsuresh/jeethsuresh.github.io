@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Bazaar",
+    "category": "Apps & distribution",
+    "description": "Find, install and update Gravitas apps across your devices. Bazaar brings verified releases, release notes and shared notification delivery into one collection.",
+    "platforms": [
+      "Android",
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web catalog"
+    ],
+    "slug": "appstore",
+    "url": "https://jeethsuresh.github.io/appstore/"
+  },
+  {
+    "name": "Daybreak",
+    "category": "Weather",
+    "description": "Hourly conditions, a daily outlook and native home-screen widgets. Choose a city or your current location, and keep the last saved forecast close when you are offline.",
+    "platforms": [
+      "Android",
+      "Desktop packages in Bazaar"
+    ],
+    "slug": "weather",
+    "url": "https://jeethsuresh.github.io/weather/"
+  },
+  {
+    "name": "Spacetime",
+    "category": "Calendar & planning",
+    "description": "Events, tasks and occasions together in an offline calendar. Add recurrence and reminders locally, then connect a server when you want sync, invitations or shared calendars.",
+    "platforms": [
+      "Android",
+      "Web",
+      "Desktop packages in Bazaar"
+    ],
+    "slug": "spacetime",
+    "url": "https://jeethsuresh.github.io/spacetime/"
+  },
+  {
+    "name": "Atlas",
+    "category": "Maps & places",
+    "description": "Save places, organize lists, trace streets and plan routes on OpenStreetMap. When you choose, share your current location with accepted friends while Atlas is open.",
+    "platforms": [
+      "Android",
+      "Web"
+    ],
+    "slug": "atlas",
+    "url": "https://jeethsuresh.github.io/atlas/"
+  },
+  {
+    "name": "Haven",
+    "category": "Media & backup",
+    "description": "Copy photos, video, audio and files to storage you own. Connect Android sources and desktop sinks, then browse your library and see which devices hold verified copies.",
+    "platforms": [
+      "Android",
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web viewer"
+    ],
+    "slug": "haven",
+    "url": "https://jeethsuresh.github.io/haven/"
+  },
+  {
+    "name": "Glyph",
+    "category": "Home & keyboard",
+    "description": "An Android home launcher and an offline system keyboard in one app. Arrange apps, folders and widgets around the way you use your phone.",
+    "platforms": [
+      "Android 8.0+"
+    ],
+    "slug": "launcher",
+    "url": "https://jeethsuresh.github.io/launcher/"
+  },
+  {
+    "name": "Switchboard TV",
+    "category": "TV & remote",
+    "description": "A lightweight native Android TV home screen with HDMI shortcuts, a directional app grid and Continue Watching from the metadata your streaming apps publish.",
+    "platforms": [
+      "Android TV"
+    ],
+    "slug": "switchboard",
+    "url": "https://jeethsuresh.github.io/switchboard/"
+  },
+  {
+    "name": "River",
+    "category": "People & conversations",
+    "description": "Give your groups a space and your topics a channel. Chat, share posts, follow discussions and call through your Gravitas identity.",
+    "platforms": [
+      "Android",
+      "Web",
+      "Desktop packages in Bazaar"
+    ],
+    "slug": "river",
+    "url": "https://jeethsuresh.github.io/river/"
+  },
+  {
+    "name": "Office",
+    "category": "Documents & collaboration",
+    "description": "Keep documents, canvases, slides and spreadsheets together in one workspace. Work locally on desktop or open your hosted workspace with Gravitas.",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web",
+      "Work on Android"
+    ],
+    "slug": "office",
+    "url": "https://jeethsuresh.github.io/office/"
+  },
+  {
+    "name": "RSS Reader",
+    "category": "Reading & feeds",
+    "description": "Bring your subscriptions and saved articles into one reader. Keep a local desktop library, or connect the optional hosted service from the web and iOS.",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Web",
+      "iOS client",
+      "News on Android"
+    ],
+    "slug": "rss",
+    "url": "https://jeethsuresh.github.io/rss/"
+  },
+  {
+    "name": "Email",
+    "category": "Mail & communication",
+    "description": "Read, search and organize downloaded email from a desktop client that keeps its local store on disk. Connect an IMAP account to synchronize your messages.",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "slug": "emails",
+    "url": "https://jeethsuresh.github.io/emails/"
+  },
+  {
+    "name": "ForceClick",
+    "category": "Selection & quick actions",
+    "description": "A native macOS menu-bar assistant for the text you have selected. Capture a thought, add a task or run a quick action without losing your place.",
+    "platforms": [
+      "macOS 13+"
+    ],
+    "slug": "forceclick",
+    "url": "https://jeethsuresh.github.io/forceclick/"
+  },
+  {
+    "name": "Playlist Mashup",
+    "category": "Music & shared listening",
+    "description": "Build a collaborative playlist across Spotify and YouTube. Edit together in real time and enable synchronized playback when your setup supports it.",
+    "platforms": [
+      "Web",
+      "Self-hosted service"
+    ],
+    "slug": "playlists",
+    "url": "https://jeethsuresh.github.io/playlists/"
+  },
+  {
+    "name": "Forge",
+    "category": "Deployment & operations",
+    "description": "Watch repositories, run defined build and test pipelines, and deploy Docker services from one dashboard. Keep project changes, logs and deployment history close together.",
+    "platforms": [
+      "Self-hosted server",
+      "Web dashboard"
+    ],
+    "slug": "forge",
+    "url": "https://jeethsuresh.github.io/forge/"
+  },
+  {
+    "name": "Gravitas",
+    "category": "Identity & shared services",
+    "description": "One identity for connected services, shared contacts and Matrix rooms. Gravitas also hosts the private Protocol Capability Registry that lets approved services discover and invoke account capabilities.",
+    "platforms": [
+      "Self-hosted server",
+      "Web dashboard",
+      "HTTP & realtime APIs"
+    ],
+    "slug": "iam-server",
+    "url": "https://jeethsuresh.github.io/iam-server/"
+  },
+  {
+    "name": "Note",
+    "category": "Notes & command line",
+    "description": "Local-first notes with a SQLite search index, a command-line interface and an optional small synchronization server. Keep notes as text files and search them quickly.",
+    "platforms": [
+      "Command line",
+      "Optional Go server"
+    ],
+    "slug": "note",
+    "url": "https://jeethsuresh.github.io/note/"
+  },
+  {
+    "name": "Tools",
+    "category": "Everyday utilities",
+    "description": "A browser toolbox for conversions, timing, planning and quick calculations. Pick a utility from the shared sidebar and get to work.",
+    "platforms": [
+      "Web"
+    ],
+    "slug": "tools",
+    "url": "https://jeethsuresh.github.io/tools/"
+  },
+  {
+    "name": "Morsel",
+    "category": "Food & journaling",
+    "description": "A quiet food journal with reusable questions and gentle reminders. Browse continuous months, record moments and keep your personal journal on your Android device.",
+    "platforms": [
+      "Android 8.0+",
+      "ARM64"
+    ],
+    "slug": "morsel",
+    "url": "https://jeethsuresh.github.io/morsel/"
+  },
+  {
+    "name": "Railyard",
+    "category": "Games & multiplayer",
+    "description": "Host browser game lobbies and phone parties through Gravitas, or play native Railyard FPS. Mix quick arcade rounds with larger multiplayer games.",
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "slug": "railyard",
+    "url": "https://jeethsuresh.github.io/railyard/"
+  }
+]

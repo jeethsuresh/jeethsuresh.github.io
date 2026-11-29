@@ -1,0 +1,22 @@
+{
+  "name": "Morsel",
+  "slug": "morsel",
+  "repository": "https://github.com/jeethsuresh/morsel",
+  "canonical": "https://jeethsuresh.github.io/morsel/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "0db067c92350f2a2c56250eb537cef30aae4ec33",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "Android notifications & alarms",
+      "Local reminders honor the app’s settings and operating-system permissions."
+    ],
+    [
+      "Android document / share interfaces",
+      "User-initiated local backup, restore and export."
+    ]
+  ]
+}
