@@ -1,0 +1,26 @@
+{
+  "name": "Railyard",
+  "slug": "railyard",
+  "repository": "https://github.com/jeethsuresh/railyard",
+  "canonical": "https://jeethsuresh.github.io/railyard/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "c3fad1dca150944ae3d1ffe8917dd7f53721f448",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "Gravitas sign-in",
+      "Authenticate lobby hosts and native online players."
+    ],
+    [
+      "Realtime lobby / game networking",
+      "Browser hosts, players and phone controllers exchange game state."
+    ],
+    [
+      "Native FPS relay / LAN",
+      "Dedicated online multiplayer alongside direct local-network play."
+    ]
+  ]
+}

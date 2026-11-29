@@ -1,0 +1,81 @@
+{
+  "name": "Railyard",
+  "category": "Games & multiplayer",
+  "headline": "Bring everyone into the game.",
+  "description": "Host browser game lobbies and phone parties through Gravitas, or play native Railyard FPS. Mix quick arcade rounds with larger multiplayer games.",
+  "platforms": [
+    "Web",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "Browser lobbies",
+      "Host FPS, RPG, RTS or Party lobbies. Guests can browse open lobbies and join phone parties as controllers."
+    ],
+    [
+      "Quick shared rounds",
+      "Emoji Stack adapts the solo arcade games into timed high-score races, with optional emoji sabotage."
+    ],
+    [
+      "Native Railyard FPS",
+      "Play ten modes across 23 maps with seven weapons, a visual Forge editor, direct LAN play and a dedicated 2–16 player relay."
+    ],
+    [
+      "More native games",
+      "Thornwake and Ember Rest also have Bazaar install and update targets; their releases are published from the appstore repository."
+    ]
+  ],
+  "connections": [
+    [
+      "Gravitas sign-in",
+      "Authenticate lobby hosts and native online players."
+    ],
+    [
+      "Realtime lobby / game networking",
+      "Browser hosts, players and phone controllers exchange game state."
+    ],
+    [
+      "Native FPS relay / LAN",
+      "Dedicated online multiplayer alongside direct local-network play."
+    ]
+  ],
+  "note": "The desktop FPS and browser games have separate capabilities. Ashvault remains the browser RPG; native Thornwake and Ember Rest downloads belong to appstore releases.",
+  "accent": "#bdcdf2",
+  "icon": "railyard-fps.svg",
+  "live": "https://games.gravitas.cool",
+  "evidence": [
+    "README.md",
+    "apps/desktop/railyard/README.md",
+    "docs/NATIVE_RELEASES.md"
+  ],
+  "slug": "railyard",
+  "repository": "https://github.com/jeethsuresh/railyard",
+  "canonical": "https://jeethsuresh.github.io/railyard/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "c3fad1dca150944ae3d1ffe8917dd7f53721f448",
+  "store_listing": true,
+  "store_url": "https://apps.gravitas.cool",
+  "store_label": "Open Bazaar",
+  "store_note": "Railyard FPS is available through the signed-in Bazaar catalog. Open Bazaar and sign in to find its desktop builds; this app does not have a public web listing.",
+  "icon_file": "product.svg",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Morsel",
+  "category": "Food & journaling",
+  "headline": "A little room to reflect.",
+  "description": "A quiet food journal with reusable questions and gentle reminders. Browse continuous months, record moments and keep your personal journal on your Android device.",
+  "platforms": [
+    "Android 8.0+",
+    "ARM64"
+  ],
+  "features": [
+    [
+      "Log your own moments",
+      "Record on-demand entries from reusable templates, or complete the check-ins assigned to a day."
+    ],
+    [
+      "Questions that fit you",
+      "Combine text, number, slider, checkbox and dropdown fields. Historical entries retain their original questions and answers."
+    ],
+    [
+      "Gentle reminders",
+      "Configure daily timeslots, enabled notifications and optional catch-up times. Precise times use Android’s optional alarm access."
+    ],
+    [
+      "Take a copy with you",
+      "Export JSON backups or CSV through Android’s document and share interfaces. Validated JSON restore replaces the journal atomically."
+    ]
+  ],
+  "connections": [
+    [
+      "Android notifications & alarms",
+      "Local reminders honor the app’s settings and operating-system permissions."
+    ],
+    [
+      "Android document / share interfaces",
+      "User-initiated local backup, restore and export."
+    ]
+  ],
+  "note": "Morsel has no account, Gravitas login or network permission. Demo View uses a separate route tree and does not load or write the personal journal.",
+  "accent": "#efbfb9",
+  "icon": "morsel.svg",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "morsel",
+  "repository": "https://github.com/jeethsuresh/morsel",
+  "canonical": "https://jeethsuresh.github.io/morsel/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "0db067c92350f2a2c56250eb537cef30aae4ec33",
+  "store_listing": true,
+  "store_url": "https://apps.gravitas.cool/apps/morsel",
+  "store_label": "View in Bazaar",
+  "icon_file": "product.svg",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}
